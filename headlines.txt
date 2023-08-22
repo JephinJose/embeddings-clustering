@@ -1,0 +1,101 @@
+OpenAI releases GPT-4 with multimodal capabilities
+Anthropic launches Claude 2 with 100k context window
+Meta open-sources Llama 2 for commercial use
+Google merges Brain and DeepMind into single AI unit
+Stability AI releases SDXL 1.0 image model
+Mistral releases 7B open model that beats Llama 2 13B
+Microsoft integrates Copilot across Office suite
+Hugging Face passes 500k models hosted
+NVIDIA H100 GPU sells out, lead times stretch to a year
+ChatGPT custom GPTs feature announced at DevDay
+Apple unveils M3 chip with 3nm process and improved Neural Engine
+Intel introduces Meteor Lake with on-chip NPU for AI
+AMD launches MI300X to challenge NVIDIA in AI accelerators
+ARM goes public in largest IPO of the year
+Qualcomm Snapdragon X Elite targets Windows on ARM laptops
+Apple silicon now powers 100% of new Macs
+TSMC delays Arizona fab to 2025 citing labor shortages
+NVIDIA market cap briefly tops 1 trillion dollars
+Raspberry Pi 5 announced with 2-3x performance jump
+Asus ROG Ally handheld launches to compete with Steam Deck
+Federer announces retirement from professional tennis
+Messi joins Inter Miami in MLS transfer
+Manchester City wins Champions League and treble
+NBA Finals see Nuggets win first championship
+Djokovic wins record 24th grand slam at US Open
+Cricket World Cup 2023 hosted by India, Australia wins
+Formula 1 Las Vegas Grand Prix held first time
+Damar Hamlin returns to NFL after cardiac arrest
+WNBA viewership hits record highs
+Saudi LIV Golf merges with PGA Tour
+Russia and Ukraine war continues into second year
+US debt ceiling deal narrowly avoids default
+Israel-Hamas conflict escalates in October
+UK PM Rishi Sunak announces Net Zero rollbacks
+EU passes AI Act with risk-based regulation framework
+Argentina elects Javier Milei as president
+Hawaii Maui wildfires kill over 100 people
+Coronation of King Charles III held in May
+Earthquake in Turkey and Syria kills tens of thousands
+Trump indicted on multiple federal and state charges
+Apple announces Vision Pro mixed reality headset
+Meta releases Quest 3 with mixed reality features
+Reddit goes through API pricing controversy and blackout
+Twitter rebrands to X under Elon Musk
+TikTok faces ban discussions in multiple countries
+Threads launches and hits 100M users in 5 days
+Microsoft completes acquisition of Activision Blizzard
+Spotify announces major layoffs and content cuts
+Disney plus password sharing crackdown begins
+Netflix wins big in WGA and SAG strikes settlements
+SpaceX Starship completes first orbital test flight
+India lands Chandrayaan-3 on lunar south pole
+JWST captures unprecedented images of exoplanet atmospheres
+Fusion ignition milestone confirmed at NIF
+Voyager 1 communication restored after months of issues
+CERN approves Future Circular Collider feasibility study
+Antarctic sea ice hits record low
+mRNA Nobel prize awarded to Kariko and Weissman
+First pig kidney transplanted into living human
+Ozempic and GLP-1 drugs dominate weight loss conversation
+Crypto markets recover from FTX collapse aftermath
+SBF found guilty on all fraud counts
+Bitcoin ETF approval debated through end of year
+Ethereum completes Shapella upgrade enabling withdrawals
+Federal Reserve continues rate hikes throughout the year
+Banking turmoil hits SVB and Signature Bank
+First Republic acquired by JPMorgan after collapse
+S&P 500 recovers from 2022 bear market
+Magnificent Seven tech stocks drive most of market gains
+Inflation eases from 2022 peak but stays above target
+US enters writers and actors strikes that lasted months
+Barbie movie crosses 1 billion at the box office
+Taylor Swift Eras tour becomes highest grossing tour ever
+Beyonce Renaissance tour also tops a billion
+Oppenheimer wins critical acclaim alongside Barbenheimer
+Spider-Man Across the Spider-Verse hits theaters
+Last of Us TV adaptation premieres to wide success
+Succession finale airs ending HBO flagship show
+Sphere venue opens in Las Vegas with U2 residency
+Friends actor Matthew Perry passes away
+Tina Turner queen of rock dies at 83
+GitHub Copilot Chat goes generally available
+Stack Overflow lays off staff amid ChatGPT impact
+Microsoft VS Code crosses 14 million monthly users
+Rust adoption grows in systems programming surveys
+Python remains most popular language in surveys
+TypeScript usage continues to overtake plain JavaScript
+Bun JavaScript runtime hits 1.0 challenging Node
+React Server Components ship in stable Next.js 13
+Vite becomes default for new frontend projects
+Docker Desktop license changes spark alternatives like Rancher
+Toyota commits to solid state batteries by 2027
+Ford F-150 Lightning production cut on slowing EV demand
+Tesla Cybertruck deliveries finally begin in November
+BYD overtakes Tesla in quarterly EV sales globally
+Rivian raises prices amid losses per vehicle
+Hertz reverses course on EV rental strategy
+Cruise robotaxi pulls vehicles after San Francisco incident
+Waymo expands driverless rides to Phoenix and SF
+GM ends Bolt EV production to focus on Ultium platform
+Hyundai Ioniq 6 wins World Car of the Year
